@@ -1,0 +1,62 @@
+<svg viewBox="0 0 680 460" width="100%" xmlns="http://www.w3.org/2000/svg">
+<title>Eye-Hand Paradigm: control and aesthetics are orthogonal</title>
+<desc>Human supplies the aesthetic goal (eye), machine supplies precise execution (hand), bridged by aesthetic structuring.</desc>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text x="40" y="34" font-size="14" font-weight="500" fill="#1f2937">控制与审美是正交的两条线 · Control and aesthetics are orthogonal</text>
+
+<g>
+<rect x="40" y="58" width="270" height="56" rx="12" stroke-width="0.5" fill="#fef3c7" stroke="#f59e0b"/>
+<text x="175" y="80" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#92400e">人 · 眼（审美目标）Human · Eye</text>
+<text x="175" y="100" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#b45309">判断"什么是好、抄谁的调" · what is good, whose style to borrow</text>
+</g>
+
+<g>
+<rect x="370" y="58" width="270" height="56" rx="12" stroke-width="0.5" fill="#dbeafe" stroke="#3b82f6"/>
+<text x="505" y="80" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#1e3a8a">机器 · 手（精确执行）Machine · Hand</text>
+<text x="505" y="100" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#1d4ed8">像素级 / 拓扑级确定性操作 · pixel-level deterministic ops</text>
+</g>
+
+<line x1="310" y1="86" x2="370" y2="86" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+<text x="340" y="74" text-anchor="middle" font-size="12" fill="#6b7280">下达 · command</text>
+
+<g>
+<rect x="40" y="150" width="600" height="52" rx="12" stroke-width="0.5" fill="#ede9fe" stroke="#8b5cf6"/>
+<text x="340" y="170" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#4c1d95">导线：审美结构化 · Conductor: aesthetic structuring</text>
+<text x="340" y="189" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#6d28d9">把"眼里的好"翻译成机器可消费的规则 / 标签 / 配方</text>
+</g>
+
+<line x1="175" y1="114" x2="175" y2="150" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+<line x1="505" y1="114" x2="505" y2="150" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+<g>
+<rect x="40" y="238" width="600" height="60" rx="12" stroke-width="0.5" fill="#ccfbf1" stroke="#14b8a6"/>
+<text x="340" y="260" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#134e4a">你已有的工具 = 这一层"手"的实例 · Instances of the "hand"</text>
+<text x="340" y="282" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#0f766e">FwTool 像素编辑 · 3D 拆件涂色 · 本地 VL 看图写配方</text>
+</g>
+
+<line x1="340" y1="202" x2="340" y2="238" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+<text x="40" y="338" font-size="14" font-weight="500" fill="#1f2937">两轴为什么"正交" · Why orthogonal</text>
+
+<line x1="40" y1="398" x2="640" y2="398" stroke="#1f2937" stroke-width="0.5"/>
+<line x1="40" y1="398" x2="40" y2="440" stroke="#1f2937" stroke-width="0.5"/>
+
+<text x="640" y="416" text-anchor="end" font-size="12" fill="#6b7280">控制精度（手）→ control precision</text>
+<text x="50" y="366" font-size="12" fill="#6b7280">审美判断（眼）aesthetic</text>
+
+<rect x="90" y="352" width="170" height="36" rx="8" fill="#ef4444" opacity="0.9"/>
+<text x="175" y="371" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">眼强 · 手强 eye+hand</text>
+
+<rect x="330" y="352" width="170" height="36" rx="8" fill="#fb7185" opacity="0.9"/>
+<text x="415" y="371" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#ffffff">眼强 · 手弱（AI 现状）eye only</text>
+
+<rect x="90" y="398" width="170" height="4" rx="2" fill="#ef4444"/>
+<rect x="330" y="398" width="170" height="4" rx="2" fill="#fb7185"/>
+
+<text x="40" y="456" font-size="12" fill="#6b7280">AI 的短板从来不是"手"，是"眼"——像素工具补不了审美判断</text>
+</svg>
