@@ -1,81 +1,89 @@
-# Eye-Hand Paradigm（眼·手范式）
+# Eye-Hand Paradigm
 
-> 一个关于「人机协作中，控制与审美为何是正交的两条线」的方法论。
-> 中文版与英文版对等，无主次之分。A Chinese and an English version, equal in status.
-
----
-
-## 一句话（One sentence）
-
-**AI 的短板从来不是「手」（精确执行），而是「眼」（审美判断）。**
-像素级工具堆得再多，也补不了审美判断——因为这两条线是正交的。
+> A methodology about why *control* and *aesthetics* are two orthogonal axes in human-machine collaboration.
+> [中文版（Chinese）](README.zh.md) · Chinese and English versions are equal in status — neither is primary.
 
 ---
 
-## 这张图（The diagram）
+## TL;DR — understand it in 30 seconds
 
-![范式图](assets/paradigm.svg)
+AI is great at the **hand** (precise, pixel-level execution) but weak at the **eye** (aesthetic judgment — knowing what looks good and why). Most tools keep sharpening the hand and wonder why the results still feel soulless. That is because **control and aesthetics are orthogonal**: piling up precision can never compensate for missing taste.
+
+The fix is a division of labor: **the human supplies the eye, the machine supplies the hand, and a "conductor" bridges them** — turning "what looks good to the eye" into rules the machine can consume.
 
 ---
 
-## 核心命题（The core claim）
+## One sentence
 
-我们把「人机协作」拆成两条**正交**的轴：
+**The shortcoming of AI was never its "hand" (precise execution), but its "eye" (aesthetic judgment).**
+Piling up pixel-level tools can never compensate for the missing aesthetic judgment — because these two axes are orthogonal.
 
-| 轴 | 谁来做 | 举例 |
+---
+
+## The diagram
+
+![Paradigm diagram](assets/paradigm.svg)
+
+---
+
+## The core claim
+
+We decompose "human-machine collaboration" into two **orthogonal** axes:
+
+| Axis | Who does it | Example |
 |---|---|---|
-| **眼** · 审美目标与判断 | 人 | 判断「什么是好、抄谁的调」 |
-| **手** · 精确执行 | 机器 | 像素级 / 拓扑级的确定性操作 |
+| **Eye** · aesthetic goal & judgment | Human | Deciding "what is good, whose style to borrow" |
+| **Hand** · precise execution | Machine | Pixel-level / topology-level deterministic operations |
 
-**关键结论：**
-1. 控制工具（手）的累积，**无法**自动带来审美判断（眼）。
-2. 反之，审美判断（眼）也无法替代精确执行（手）。
-3. 真正的人机协作，不是「让机器习得审美」，而是 **「人提供审美目标，机器提供精确执行」，中间靠一根「导线」桥接**。
+**Key conclusions:**
+1. Accumulating control tools (the hand) does **not** automatically produce aesthetic judgment (the eye).
+2. Conversely, aesthetic judgment (the eye) cannot replace precise execution (the hand).
+3. Real human-machine collaboration is not "teaching the machine aesthetics", but **"the human supplies the aesthetic goal, the machine supplies precise execution"**, bridged by a "conductor".
 
 ---
 
-## 那根「导线」是什么（The bridge）
+## What is the "conductor" (the bridge)
 
-把「眼里的好」翻译成「机器可消费的规则 / 标签 / 配方」——这一步，是大多数工具真正空着的一格，也是本范式能成立的关键。
+Translating "what looks good in the eye" into "rules / tags / recipes the machine can consume" — this step is the empty slot most tools leave unfilled, and the very reason this paradigm holds.
 
 ```
-人（眼） ──审美目标──▶  导线：审美结构化  ──规则/标签/配方──▶  机器（手）
+Human (eye) ──aesthetic goal──▶  Conductor: aesthetic structuring  ──rules/tags/recipes──▶  Machine (hand)
 ```
 
 ---
 
-## 我验证这个范式的实例（Instances that verified it）
+## Instances that verified this paradigm
 
-> 源码原则上不公开；下面给出**源码的思维导图与大题框架**，说明「方法可复现、实现可闭源」。
+> Source code is not published in principle; below we provide the **mind map and high-level framework** of the source, showing that "the method is reproducible while the implementation stays closed".
 
-| 实例 | 属于哪一层 | 公开什么 |
+| Instance | Which layer | What is published |
 |---|---|---|
-| 像素级图像编辑工具（FwTool） | 手 | 架构 + 思维导图 |
-| 3D 拆件 / 涂色台 | 手 | 流程 + 框架 |
-| 本地 VL 看图抽「风格配方」 | 导线 | 方法论 |
-| 审美范式（11 维 + 导演） | 眼（的规则化） | 范式本身 |
+| Pixel-level image editing tool (FwTool) | Hand | Architecture + mind map |
+| 3D part-splitting / painting console | Hand | Workflow + framework |
+| Local VL model extracting a "style recipe" | Conductor | Methodology |
+| Aesthetic paradigm (11 dimensions + director) | Eye (as rules) | The paradigm itself |
 
 ---
 
-## 目录结构（Repository layout）
+## Repository layout
 
 ```
 .
-├── README.md            # 本文件（中英对照总纲）
-├── README.en.md         # 英文版总纲
+├── README.md            # English overview (this file)
+├── README.zh.md         # Chinese overview
 ├── assets/
-│   └── paradigm.svg     # 范式图
+│   └── paradigm.svg     # The paradigm diagram
 ├── docs/
-│   ├── method.zh.md     # 方法论（中文）
-│   ├── method.en.md     # 方法论（英文）
-│   ├── framework.zh.md  # 源码的思维导图 / 大体框架（中文）
-│   └── framework.en.md  # 源码的思维导图 / 大体框架（英文）
+│   ├── method.zh.md     # Methodology (Chinese)
+│   ├── method.en.md     # Methodology (English)
+│   ├── framework.zh.md  # Mind map / high-level framework (Chinese)
+│   └── framework.en.md  # Mind map / high-level framework (English)
 └── LICENSE
 ```
 
 ---
 
-## 声明（Disclaimer）
+## Disclaimer
 
-- 本仓库公开的是**范式、方法与框架**，不公开任何工具的完整源码。
-- 理念是「方法可复现，实现可闭源」——你用任何语言都能照着范式复现。
+- This repository publishes **paradigm, method, and framework** — not the full source code of any tool.
+- The philosophy is "the method is reproducible, the implementation stays closed" — you can reproduce the paradigm in any language.
