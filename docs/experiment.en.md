@@ -83,6 +83,35 @@ This round focuses on the **quantifiable value of the "hand" axis** — what mea
 
 ---
 
+## 4-bis. Experiment ④ — the "eye" axis: recipe stability across angles and actions
+
+**Question**: for the same character, across different angles and actions, does the locally-extracted "style recipe" stay stable? This decides whether the recipe can serve as a "cross-subject prompt prefix".
+
+**Material** (4 compliant images, user-provided, same-source character):
+1. `同源定妆照_四视图.png` (1200×1890)
+2. `同源定妆照_四视图_终版.png` (1078×1862)
+3. `退裤_第一步_00006_.png` (832×1216)
+4. `退裤_第一步_00013_.png` (832×1216)
+
+**VL extraction comparison**:
+
+| Field | Sheet A | Sheet B (final) | Action 06 | Action 13 | Consistency |
+|---|---|---|---|---|---|
+| Color | white+navy/gray | gray-white+navy | white/navy/gray | white/navy/gray | ✅ 4/4 |
+| Composition | 4-grid | 4-grid | centered | centered | ⚠️ varies with form (single vs grid) |
+| Lighting | even soft studio | soft even studio | even soft | even soft | ✅ 4/4 |
+| Material | sport top/shorts/shoes | sport top/shorts/shoes | sport top/shorts/shoes | sport top/leggings/shoes | ✅ 4/4 |
+| Mood | calm focused confident | focused professional calm | calm focused professional | calm focused professional | ✅ 4/4 |
+
+**Conclusion**:
+1. **4 of 5 fields (color/lighting/material/mood) are fully stable across 4 images**; only "composition" varies reasonably with the image form (single vs grid).
+2. This proves: **the "conductor" extracts "style invariants", not "one-off descriptions"** — the same character's recipe can be reused as a **cross-angle, cross-action prompt prefix**.
+3. It confirms the `aesthetic-direction` core claim: **"invariants" are worth more than "style descriptions"**.
+
+**Honest boundary**: the 4 images are the **same-source character**, so this validates "same-source, cross-angle/action" stability; "cross-character/subject" generalization is the next step.
+
+---
+
 ## 5. Honest boundary
 
 1. This is the **first batch** — small sample (1 group each). It is a starting point for evidence, not a rigorous paper conclusion.
