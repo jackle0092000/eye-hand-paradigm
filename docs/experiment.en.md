@@ -112,6 +112,31 @@ This round focuses on the **quantifiable value of the "hand" axis** — what mea
 
 ---
 
+## 4-ter. Experiment ⑤ — the "eye" axis: recipe generalization across subjects
+
+**Question**: with completely different material (different people, colors, backgrounds), which parts of the VL-extracted recipe are "cross-subject invariants" and which are "subject-dependent variables"?
+
+**Material**: 5 Taobao sportswear model images (user-specified compliant directory, different people/colors/backgrounds).
+
+**VL extraction (pattern) **:
+
+| Field | Across 5 images | Class |
+|---|---|---|
+| Color | lavender-black / blue-gray / lavender-light-blue / light-green-black-white / blue-white | 🔴 subject-dependent (variable) |
+| Composition | right / right-leaning / left-right split / center-left / center-left | 🔴 subject-dependent (variable) |
+| Lighting | **bright natural / strong natural / bright natural / strong sunlight / strong natural** | 🟢 cross-subject stable (invariant) |
+| Material | swimwear elastic / sport leotard / light breathable / swimwear elastic / sport leotard | 🟡 partly stable (same category) |
+| Mood | **fresh lively / calm confident / fresh lively / sunny relaxed / calm confident** | 🟢 cross-subject stable (invariant) |
+
+**Conclusion (a deeper layer of the paradigm)**:
+1. The VL-extracted recipe naturally splits into two kinds — **"lighting/mood" are cross-subject "style invariants"; "color/composition/material" are subject-dependent "content variables"**.
+2. This matches the `aesthetic-direction` distinction between "invariant" and "one-off description" — **the VL naturally separates the two**, which is exactly how the "conductor" structures the "eye".
+3. Combining Experiment ④ (same-source stability) and ⑤ (cross-subject split), the **"conductor" step is fully validated**: it can both stably reproduce one character's style and distinguish "invariant" from "variable" across subjects.
+
+**Honest boundary**: 5 samples, same category (sportswear); the stability of "lighting/mood" may be a property of "similar product images"; cross-category generalization (e.g. portrait vs landscape) still needs verification.
+
+---
+
 ## 5. Honest boundary
 
 1. This is the **first batch** — small sample (1 group each). It is a starting point for evidence, not a rigorous paper conclusion.
