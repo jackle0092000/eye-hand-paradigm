@@ -77,7 +77,9 @@ Human (eye) ──aesthetic goal──▶  Conductor: aesthetic structuring  ─
 │   ├── method.zh.md     # Methodology (Chinese)
 │   ├── method.en.md     # Methodology (English)
 │   ├── framework.zh.md  # Mind map / high-level framework (Chinese)
-│   └── framework.en.md  # Mind map / high-level framework (English)
+│   ├── framework.en.md  # Mind map / high-level framework (English)
+│   ├── experiment.zh.md # Controlled experiment log (Chinese)
+│   └── experiment.en.md # Controlled experiment log (English)
 └── LICENSE
 ```
 

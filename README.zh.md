@@ -77,7 +77,9 @@ AI 强在「手」（精确、像素级的执行），弱在「眼」（审美�
 │   ├── method.zh.md     # 方法论（中文）
 │   ├── method.en.md     # 方法论（英文）
 │   ├── framework.zh.md  # 源码的思维导图 / 大体框架（中文）
-│   └── framework.en.md  # 源码的思维导图 / 大体框架（英文）
+│   ├── framework.en.md  # 源码的思维导图 / 大体框架（英文）
+│   ├── experiment.zh.md # 对照实验记录（中文）
+│   └── experiment.en.md # 对照实验记录（英文）
 └── LICENSE
 ```
 
