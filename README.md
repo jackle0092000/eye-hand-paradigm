@@ -55,6 +55,7 @@ Human (eye) ──aesthetic goal──▶  Conductor: aesthetic structuring  ─
 ## Instances that verified this paradigm
 
 > Source code is not published in principle; below we provide the **mind map and high-level framework** of the source, showing that "the method is reproducible while the implementation stays closed".
+> **Mind the bar**: this repository is not a tutorial. The paradigm gives you a map and a criterion, not a shortcut. To reproduce it, you must already have the hands — native tooling, reverse engineering, local model deployment. What is impressive here is the person, not the AI, and not the tool.
 
 | Instance | Which layer | What is published |
 |---|---|---|
@@ -93,4 +94,4 @@ Human (eye) ──aesthetic goal──▶  Conductor: aesthetic structuring  ─
 ## Disclaimer
 
 - This repository publishes **paradigm, method, and framework** — not the full source code of any tool.
-- The philosophy is "the method is reproducible, the implementation stays closed" — you can reproduce the paradigm in any language.
+- The philosophy is "the method is reproducible, the implementation stays closed" — but **reproducing it assumes you already have the hands**. This is not a place that teaches you to build tools: if you have not grown those hands yet, do not talk about playing with AI. Grabbing an off-the-shelf model or tool is never a pass to rival the "gods" — what matters is the person, not the AI.
