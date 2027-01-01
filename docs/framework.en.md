@@ -2,6 +2,7 @@
 
 > This file publishes the **mind map and high-level framework** of the tools, to demonstrate "the method is reproducible while the implementation stays closed".
 > It contains no complete source code that can be compiled or run directly.
+> **Mind the bar**: this is not a tutorial. The framework gives you a map, not a shortcut. To reproduce it, you must already have the hands — native tooling, reverse engineering, local model deployment. What is impressive here is the person, not the AI, and not the tool.
 
 ## 1. Pixel-level image editing tool (FwTool)
 

@@ -70,8 +70,8 @@ AI 强在「手」（精确、像素级的执行），弱在「眼」（审美�
 
 ```
 .
-├── README.md            # 本文件（中英对照总纲）
-├── README.en.md         # 英文版总纲
+├── README.md            # 英文版总纲
+├── README.zh.md         # 中文版总纲（本文件）
 ├── assets/
 │   └── paradigm.svg     # 范式图
 ├── docs/

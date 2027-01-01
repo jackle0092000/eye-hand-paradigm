@@ -121,7 +121,7 @@ A local VL (Qwen3VL-4B) extracts a 5-field recipe from an image, each field dire
 - **Publishable**: paradigm, method, architecture, mind map, high-level framework.
 - **Not publishable**: the concrete source code (implementation details).
 
-The philosophy: **the method is reproducible, the implementation stays closed.** Anyone who reads the paradigm can reproduce it in any language — that is "teaching to fish".
+The philosophy: **the method is reproducible, the implementation stays closed.** But let's be blunt — what is published is a **map**, not a **car**. Reproducing it assumes you already have the hands: native tooling, reverse engineering, local model deployment. Without those hands, you see gibberish; with them, you know exactly what it is worth. This is not a place that teaches you to build tools, and it never intended to. **What is impressive here is the person, not the AI, and not the tool.**
 
 ---
 
